@@ -1,0 +1,159 @@
+@import url('https://fonts.googleapis.com/css2?family=Gaegu:wght@300;400;700&family=Noto+Sans+KR:wght@300;400;500;700;900&family=Gowun+Batang:wght@400;700&display=swap');
+
+:root {
+  /* 🎨 Beauty Inside Poster Palette - Vivid Pastels */
+  --mint: #5BC4A8;
+  --mint-soft: #A8E6CF;
+  --coral: #FF8A80;
+  --coral-soft: #FFCDD2;
+  --sun: #FFD54F;
+  --sun-soft: #FFF59D;
+  --sky: #81D4FA;
+  --sky-soft: #B3E5FC;
+  --peach: #FFAB91;
+  --peach-soft: #FFE0B2;
+  --violet: #CE93D8;
+  --violet-soft: #E1BEE7;
+  --rose: #F48FB1;
+  --lime: #C5E1A5;
+
+  /* UI Colors */
+  --bg: #FFFBF5;
+  --ink: #2D2D2D;
+  --muted: #757575;
+  --card: rgba(255, 255, 255, 0.92);
+  --card-glass: rgba(255, 255, 255, 0.75);
+  --border: rgba(0, 0, 0, 0.06);
+  --shadow-soft: 0 8px 32px rgba(0, 0, 0, 0.08);
+  --shadow-elevated: 0 20px 60px rgba(0, 0, 0, 0.12);
+
+  /* Gradients */
+  --gradient-warm: linear-gradient(135deg, var(--peach-soft), var(--sun-soft), var(--coral-soft));
+  --gradient-cool: linear-gradient(135deg, var(--mint-soft), var(--sky-soft), var(--violet-soft));
+  --gradient-rainbow: linear-gradient(90deg, var(--coral), var(--sun), var(--mint), var(--sky), var(--violet));
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  height: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100%;
+  font-family: "Noto Sans KR", -apple-system, BlinkMacSystemFont, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 🌈 Beauty Inside 스타일 배경 - 컬러풀한 모자이크 느낌 */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  background:
+    /* 좌상단 민트 */
+    radial-gradient(ellipse 600px 500px at 5% 10%, rgba(91, 196, 168, 0.35), transparent 70%),
+    /* 우상단 피치 */
+    radial-gradient(ellipse 500px 400px at 95% 5%, rgba(255, 171, 145, 0.4), transparent 65%),
+    /* 중앙 좌측 스카이 */
+    radial-gradient(ellipse 400px 600px at 10% 50%, rgba(129, 212, 250, 0.3), transparent 60%),
+    /* 중앙 우측 바이올렛 */
+    radial-gradient(ellipse 450px 450px at 90% 45%, rgba(206, 147, 216, 0.35), transparent 65%),
+    /* 하단 중앙 썬 */
+    radial-gradient(ellipse 700px 400px at 50% 95%, rgba(255, 213, 79, 0.4), transparent 70%),
+    /* 좌하단 코랄 */
+    radial-gradient(ellipse 350px 350px at 15% 85%, rgba(255, 138, 128, 0.3), transparent 60%),
+    /* 우하단 라임 */
+    radial-gradient(ellipse 400px 350px at 85% 90%, rgba(197, 225, 165, 0.35), transparent 65%);
+  animation: bgFloat 20s ease-in-out infinite;
+}
+
+@keyframes bgFloat {
+
+  0%,
+  100% {
+    transform: scale(1) rotate(0deg);
+  }
+
+  50% {
+    transform: scale(1.05) rotate(1deg);
+  }
+}
+
+/* 부드러운 노이즈 텍스처 */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  opacity: 0.03;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  pointer-events: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: var(--coral);
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.small {
+  font-size: 13px;
+}
+
+::selection {
+  background: rgba(255, 138, 128, 0.3);
+  color: var(--ink);
+}
+
+/* 유틸리티 애니메이션 */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse {
+
+  0%,
+  100% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+
+  100% {
+    background-position: 200% 0;
+  }
+}

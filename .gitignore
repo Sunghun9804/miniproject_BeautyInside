@@ -1,0 +1,50 @@
+# ===== NEVER COMMIT (git backups / secrets) =====
+.git_BACKUP/
+.env
+.env.*
+*.pem
+*.key
+
+# ===== frontend (node) =====
+node_modules/
+dist/
+build/
+.vite/
+.cache/
+
+# ===== backend (python) =====
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.log
+
+# ===== data (large assets) =====
+data/celebs/images/
+*.zip
+
+# ===== local debug / dumps =====
+_hit_*.txt
+file_tree_*.txt
+*_tree_*.txt
+sample.jpg
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+
+# --- secrets ---
+**/serviceAccountKey.json
+**/*serviceAccount*.json
+.env
+.env.*
+
+# --- large artifacts / datasets ---
+backend/data/
+data/
+**/*.npy
+**/*.jpg
+**/*.jpeg
+**/*.png
+**/*.zip
+

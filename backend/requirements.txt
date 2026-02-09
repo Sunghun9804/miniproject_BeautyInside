@@ -1,0 +1,31 @@
+# FastAPI & WebSocket
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+websockets>=12.0
+python-multipart>=0.0.6
+
+# Pydantic
+pydantic>=2.5.3
+pydantic-settings>=2.1.0
+
+# Image Processing
+opencv-python-headless>=4.9.0.80
+Pillow>=10.2.0
+numpy>=1.26.3
+
+# Face Analysis
+deepface>=0.0.79
+mediapipe>=0.10.9
+tf-keras>=2.15.0
+
+# Firebase (선택적 - 스크립트용, 런타임 불필요)
+firebase-admin>=6.4.0
+
+# Utilities
+python-dotenv>=1.0.0
+scipy>=1.12.0
+
+# Testing
+pytest>=7.4.4
+pytest-asyncio>=0.23.3
+httpx>=0.26.0
